@@ -15,4 +15,4 @@ do
 done <<< $DISK_USAGE
 
 
-sh mail.sh "DevOps Team" "High Disk Usage" $IP $MSG "naveen.mahendarker@gmail.com" "ALERT :: High Disk Usage"
+sh mail.sh "DevOps Team" "High Disk Usage" "$IP" "$MSG" "naveen.mahendarker@gmail.com" "ALERT :: High Disk Usage"
