@@ -4,7 +4,7 @@ TO_TEAM=$1
 ALERT_TYPE=$2
 IP_ADDRESS=$3
 MSG=$4
-FINAL_MSG=$(printf '%s\n' "$MSG" | sed 's/[]\/$*.^[]/\\&/g')
+FINAL_MSG=$(printf '%s\n' "$MSG" | sed 's/[]\/$*.^[]/\\&/g; s/\\n/<br>/g')
 TO_ADDRESS=$5
 SUBJECT=$6 
 
